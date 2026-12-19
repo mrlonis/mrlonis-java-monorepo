@@ -13,6 +13,7 @@ updates:
     directories:
       - "/buildSrc"
       - "/color-drench-board-game"
+      - "/csci-b-443"
       - "/csci-c-343"
       - "/dna-sequence-aligner"
       - "/image-comparison"
@@ -20,7 +21,7 @@ updates:
       - "/random-workspace"
       - "/shortest-path-finder"
       - "/text-statistics"
-      - "twitter-bot"
+      - "/twitter-bot"
     schedule:
       interval: "monthly"
     allow:
