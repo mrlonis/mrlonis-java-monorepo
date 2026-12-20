@@ -8,7 +8,7 @@ updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "monthly"
+      interval: "daily"
   - package-ecosystem: "gradle" # See documentation for possible values
     directories:
       - "/buildSrc"
@@ -23,7 +23,7 @@ updates:
       - "/text-statistics"
       - "/twitter-bot"
     schedule:
-      interval: "monthly"
+      interval: "daily"
     allow:
       - dependency-type: "all"
     open-pull-requests-limit: 5
