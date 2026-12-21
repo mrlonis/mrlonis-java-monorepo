@@ -14,18 +14,7 @@ updates:
     schedule:
       interval: "daily"
   - package-ecosystem: "gradle" # See documentation for possible values
-    directories:
-      - "/buildSrc"
-      - "/color-drench-board-game"
-      - "/csci-b-443"
-      - "/csci-c-343"
-      - "/dna-sequence-aligner"
-      - "/image-comparison"
-      - "/line-sweeper"
-      - "/random-workspace"
-      - "/shortest-path-finder"
-      - "/text-statistics"
-      - "/twitter-bot"
+    directory: "/"
     schedule:
       interval: "daily"
     allow:
